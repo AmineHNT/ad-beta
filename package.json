@@ -1,0 +1,10 @@
+{
+  "name": "ad-beta",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "qs": "6.5.2",
+    "node-fetch": "2.6.0",
+    "tar": "4.4.13"
+  }
+}
